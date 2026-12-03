@@ -17,3 +17,7 @@ Table of content
 | | 2.3.1 C# | [Click Here](./NIE/sem3/c-sharp/)  |
 | | 2.3.2 SQL | [Click Here](./NIE/sem3/oracle_sql/) |
 | | 2.3.3 Web Technologies | [Click Here](./NIE/sem3/web_tech/)|
+| | 2.4 Sem4 | |
+| | 2.4.1 Networking | [Click Here](./NIE/sem4/networking/)  |
+| | 2.4.2 PHP_MySQL | [Click Here](./NIE/sem4/php_mysql/) |
+| | 2.4.3 Python | [Click Here](./NIE/sem4/python/)|

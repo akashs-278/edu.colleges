@@ -1,3 +1,4 @@
+# Own Code!!
 password = input("Enter your password: ")
 
 if (len(password) >= 6 and len(password) <= 20

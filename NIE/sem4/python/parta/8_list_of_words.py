@@ -1,3 +1,4 @@
+# Own Code!!
 words = input("Enter a list of words separated by spaces: ").split()
 longest = max(words, key=len)
 

@@ -1,3 +1,4 @@
+# Own Code!!
 X = int(input("Enter the starting range (X): "))
 Y = int(input("Enter the ending range (X): "))
 

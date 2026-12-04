@@ -1,8 +1,8 @@
 # without using class
-def add(a, b):
+def add(a:int, b:int):
     return a + b
 
-def add_three(a, b, c):
+def add_three(a:int, b:int, c:int):
     return a + b + c
 
 

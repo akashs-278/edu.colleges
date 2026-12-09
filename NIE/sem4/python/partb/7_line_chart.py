@@ -1,3 +1,5 @@
+# Own Code!!
+
 import matplotlib.pyplot as plt
 
 # Data

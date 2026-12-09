@@ -1,3 +1,5 @@
+# Own Code!!
+
 from tkinter import *  # type: ignore
 
 # Create main window
